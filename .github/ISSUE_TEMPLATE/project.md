@@ -2,6 +2,7 @@
 name: Project
 about: For project owners in our core team to kick off new projects
 labels: project
+type: project
 assignees: ""
 ---
 
